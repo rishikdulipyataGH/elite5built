@@ -1,0 +1,82 @@
+name,hardness,brand,category,spectrum,speed,surfaceTexture,sleeveFriendliness,baseMaterial,padThickness,basePlushness,baseAdherence,coating,overallRating
+Shidenkai V2,mid,Elite5,Speed,97.5,Glass Hybrid Speed,Lightly textured glass surface,Friendly,Poron,3.3 mm,Firm,Strong,TRUE,★★★★★
+Raiden,mid,Elite5,Speed,92.5,Extremely Fast,Silky smooth minimal texture,Usable,Poron,4.0 mm,X-Soft,Strong,FALSE,★★★★★
+Key83,mid,Elite5,Balanced-Speed,72.5,Balanced Speed,Lightly textured hexagonal pattern,Friendly,Poron,3.0 mm,Firm,Strong,FALSE,★★★★★
+Hien,mid,Elite5,Balanced-Speed,70.0,Textured Speed,Very rough highly textured,Usable,Poron,4.0 mm,Soft,Strong,FALSE,★★★★★
+Hayate Otsu,mid,Elite5,Balanced-Speed,68.0,Balanced Speed,Fine grainy texture smooth yet controlled,Friendly,Poron,4.0 mm,Soft,Strong,FALSE,★★★★★
+Zero,mid,Elite5,Balanced,50.0,Balanced,Fine woven subtle grain,Unfriendly,Poron,4.5 mm,Soft,Strong,FALSE,★★★★★
+Saturn,mid,Elite5,Balanced-Control,35.0,Control Medium,Mostly smooth with light texture,Friendly,Poron,4.0 mm,Soft,Strong,FALSE,★★★★★
+Type99,mid,Elite5,Control,15.0,Control Low Speed,Smooth with high stopping power,Usable,Poron,3.7 mm,Firm,Strong,FALSE,★★★★★
+Hien,soft,Artisan,Balanced-Speed,70.0,Balanced-Speed,Rough,Usable,Poron,4.3 mm,Soft,Moderate,FALSE,★★★★★
+Key-83,mid,Artisan,Balanced-Speed,72.5,Balanced-Speed,Textured,Friendly,Poron,3.3 mm,Firm,Moderate,FALSE,★★★★★
+Raiden (Worn in),xsoft,Artisan,Balanced,50.0,Balanced,Smooth,Usable,Poron,4.0 mm,X-Soft,Strong,FALSE,★★★★☆
+Type-99,mid,Artisan,Controlled-Balance,27.0,Controlled-Balance,Slightly Textured,Usable,Poron,3.7 mm,Firm,Moderate,FALSE,★★★★★
+Zero,soft,Artisan,Balanced,50.0,Balanced,Textured,Unfriendly,Poron,4.5 mm,Soft,Strong,FALSE,★★★★★
+Crimson Remains,mid,AbyssGaming,Speed,90.0,Speed,Smooth,Friendly,Polyurethane,3.3 mm,Firm,Moderate,TRUE,★★★★★
+Duckbill,soft,ATK,Speed,92.0,Speed,Silky Smooth,Friendly,Inoue Poron Polyurethane,4.9 mm,Soft,Sticky,FALSE,★★★★★
+Ruin,soft,InfinityMice,Speed,91.0,Speed,Smooth Textured,Usable,Polyurethane,4.0 mm,Soft,Strong,FALSE,★★★★★
+Energon Pro,soft,Lamzu,Speed,93.0,Speed,Silky Smooth,Friendly,Poron,4.0 mm,Soft,Strong,FALSE,★★★★★
+Neptune Pro,firm,LGG,Speed,89.0,Speed,Smooth Textured,Usable,Poron + PU Bottom,2.9 mm,Firm,Weak,FALSE,★★★★☆
+Breeze Star Flash,soft,Matrova,Speed,94.0,Speed,Silky Smooth,Friendly,Polyurethane Foam,4.7 mm,Soft,Moderate,FALSE,★★★★★
+Jinsoku (New Version),xsoft,Tenta-X,Speed,95.0,Speed,Smooth Textured,Usable,Polyurethane,3.9 mm,X-Soft,Strong,FALSE,★★★★★
+Ultraneon,soft,Ultraglide MGG,Speed,88.0,Speed,Smooth Textured,Friendly,Polyurethane Rubber,5.0 mm,Soft-Mid,Sticky,FALSE,★★☆☆☆
+Ace Glimpse,mid,Wraith,Speed,96.0,Speed,Smooth Textured,Friendly,Poron,3.2 mm,Mid,Strong,FALSE,★★★★★
+Heavy Bee P.Chen,mid,X-Raypad,Speed,91.5,Speed,Slightly Textured,Usable,Polyurethane,4.0 mm,Soft-Mid,Strong,FALSE,★★★★★
+Sword,soft,Aimstar,Balanced-Speed,72.0,Balanced-Speed,Smooth,Unfriendly,Polyurethane Foam,4.0 mm,Soft,Moderate,FALSE,★★★☆☆
+X83,soft,ATK,Balanced-Speed,74.0,Balanced-Speed,Textured,Friendly,Inoue Poron Polyurethane,5.1 mm,Softer,Moderate,FALSE,★★★★☆
+Hyperion,firm,LGG x Pulsar,Balanced-Speed,76.0,Balanced-Speed,Smooth Textured,Usable,Poron + PU Bottom,2.9 mm,Firm,Weak,FALSE,★★★★★
+Vein PU,mid,Matrova,Balanced-Speed,71.0,Balanced-Speed,Smooth,Unfriendly,Polyurethane Rubber,4.2 mm,Soft,Sticky,FALSE,★★★★★
+Genesis,mid,Padsmith,Balanced-Speed,78.0,Balanced-Speed,Silky Smooth,Friendly,CR Foam,3.3 mm,Soft-Mid,Weak,FALSE,★★★★★
+P-51 Mustang,mid,Puretrak,Balanced-Speed,77.0,Balanced-Speed,Silky Smooth,Friendly,Alpha Cell,3.8 mm,Soft-Mid,Sticky,FALSE,★★★★★
+KOSMO,xsoft,Santali,Balanced-Speed,73.0,Balanced-Speed,Textured,Usable,Poron,4.2 mm,X-Soft,Moderate,FALSE,★★★★★
+Singularity,hard,Tekkusai,Balanced-Speed Glass,80.0,Balanced-Speed Glass,Smooth Textured,Encouraged,Rubber,4.0 mm,Hard/Glass,Weak,FALSE,★★★★★
+Gentian,soft,Aimstar,Balanced,52.0,Balanced,Slightly Textured,Usable,Polyurethane Foam,4.0 mm,Soft,Moderate,FALSE,★★★☆☆
+Thorn,soft,Aimstar,Balanced,51.0,Balanced,Textured,Usable,Polyurethane Foam,4.0 mm,Soft,Moderate,FALSE,★★★★☆
+Kong,soft,ATK,Balanced,49.0,Balanced,Smooth Textured,Unfriendly,Polyurethane Foam,4.3 mm,Softer,Moderate,FALSE,★★★★☆
+AP01,soft,Darmoshark,Balanced,50.5,Balanced,Textured,Unfriendly,Polyurethane Foam,3.9 mm,Soft,Moderate,FALSE,★★★★☆
+Cupido,mid,DGG,Balanced,48.0,Balanced,Smooth Textured,Usable,Rubber,4.1 mm,Firm,Abysmal,FALSE,★★★☆☆
+Tang Dao Pioneer,xsoft,ESPTiger,Balanced,51.5,Balanced,Textured,Unfriendly,Polyurethane Foam,4.2 mm,X-Soft,Sticky,FALSE,★★★☆☆
+Blitz,soft,La Onda,Balanced,49.5,Balanced,Slightly Textured,Unfriendly,Polyurethane,3.5 mm,Soft,Moderate,FALSE,★★★★★
+Saturn,soft,LGG,Balanced,50.8,Balanced,Slightly Textured,Usable,NR Foam,3.5 mm,Soft,Weak,FALSE,★★★★☆
+Saturn Pro,soft,LGG,Balanced,50.3,Balanced,Slightly Textured,Usable,Poron,4.5 mm,Soft-Mid,Weak,FALSE,★★★★☆
+BalanceX PU,mid,Matrova,Balanced,49.8,Balanced,Textured,Usable,Polyurethane Rubber,3.8 mm,Soft,Sticky,FALSE,★★★★☆
+The Return,soft,Midori,Balanced,52.5,Balanced,Slightly Textured,Usable,Polyurethane,5.6 mm,Soft-Mid,Strong,FALSE,★★★★★
+Cascade,mid,MizuWorks,Balanced,48.5,Balanced,Smooth Textured,Usable,Poron,4.0 mm,Soft-Mid,Strong,FALSE,★★★★☆
+Zero,soft,PK,Balanced,47.0,Balanced,Smooth Textured,Unfriendly,Rubber,4.0 mm,Soft,Weak,FALSE,★★★★☆
+ES2,soft,Pulsar,Balanced,53.0,Balanced,Silky Smooth,Friendly,Alpha Cell,2.9 mm,Soft,Sticky,FALSE,★★★★★
+Gigantus V2,mid,Razer,Balanced,46.0,Balanced,Smooth Textured,Friendly,Rubber,2.9 mm,Firm,Weak,FALSE,★★★☆☆
+Strider,mid,Razer,Balanced,45.0,Balanced,Rough,Usable,Rubber,3.2 mm,Firm,Weak,FALSE,★★★☆☆
+QCK Heavy,mid,SteelSeries,Balanced,44.0,Balanced,Smooth Textured,Usable,Rubber,5.9 mm,Soft-Mid,Weak,FALSE,★★☆☆☆
+Maboroshi,soft,TALONGAMES,Balanced,47.5,Balanced,Slightly Textured,Unfriendly,Rubber,4.7 mm,Soft,Weak,TRUE,★★★★☆
+Raku,soft,TALONGAMES,Balanced,46.5,Balanced,Slightly Textured,Friendly,Rubber,4.5 mm,Soft,Weak,FALSE,★★★☆☆
+Taisui,soft,Trashpad,Balanced,48.8,Balanced,Slightly Textured,Usable,Rubber,4.4 mm,Softer,Weak,FALSE,★★★★☆
+Ultracontrol V2,mid,Ultraglide MGG,Balanced,47.8,Balanced,Textured,Usable,Polyurethane Rubber,4.2 mm,Soft-Mid,Sticky,FALSE,★★★☆☆
+Qisha (Speed),xsoft,WL,Balanced,54.0,Balanced,Smooth,Friendly,Poron,4.5 mm,X-Soft,Strong,FALSE,★★★★☆
+Aqua Control II,mid,X-Raypad,Balanced,45.5,Balanced,Rough,Unfriendly,Rubber,4.0 mm,Mid,Weak,FALSE,★★★☆☆
+Justice,soft,Aimstar,Controlled-Balance,32.0,Controlled-Balance,Smooth,Friendly,Polyurethane Foam,4.0 mm,Soft,Moderate,FALSE,★★★★☆
+Blaze,soft,ATK,Controlled-Balance,31.0,Controlled-Balance,Smooth,Usable,Polyurethane Foam,4.3 mm,Softer,Moderate,FALSE,★★★☆☆
+Levi,soft,ATK,Controlled-Balance,33.0,Controlled-Balance,Smooth Textured,Friendly,Inoue Poron Polyurethane,4.4 mm,Softer,Moderate,FALSE,★★★★☆
+QuinSui XuanNiao,soft,ESPTiger,Controlled-Balance,28.0,Controlled-Balance,Silky Smooth,Friendly,Rubber,4.4 mm,Soft,Weak,FALSE,★★★☆☆
+Shogun,soft,InfinityMice,Controlled-Balance,34.0,Controlled-Balance,Silky Smooth,Friendly,Polyurethane,4.0 mm,Soft,Strong,FALSE,★★★★★
+Harut,hard,Lockon,Controlled-Balance Glass,38.0,Controlled-Balance Glass,Smooth,Encouraged,Silicone,4.0 mm,Hard/Glass,Weak,FALSE,★★★★★
+Scarlet Formulated Rubber,soft,Matrova,Controlled-Balance,29.0,Controlled-Balance,Smooth,Usable,Rubber,3.8 mm,Softer,Moderate,FALSE,★★★☆☆
+MF1,mid,Puretrak,Controlled-Balance,27.0,Controlled-Balance,Silky Smooth,Friendly,Rubber,3.2 mm,Soft-Mid,Abysmal,FALSE,★★☆☆☆
+Shou,soft,TALONGAMES,Controlled-Balance,26.0,Controlled-Balance,Smooth,Usable,Rubber,4.5 mm,Soft,Weak,FALSE,★★★☆☆
+Black,mid,Trashpad,Controlled-Balance,25.0,Controlled-Balance,Smooth Textured,Usable,Rubber,3.5 mm,Soft-Mid,Weak,FALSE,★★★☆☆
+Yan Pro,mid,Trashpad,Controlled-Balance,30.0,Controlled-Balance,Smooth Textured,Usable,Polyurethane,3.8 mm,Soft-Mid,Moderate,FALSE,★★★★☆
+Neko,soft,UnusualWay,Controlled-Balance,36.0,Controlled-Balance,Smooth Textured,Usable,Inoue Poron Polyurethane,4.4 mm,Softer,Moderate,FALSE,★★★★★
+Purple,xsoft,WL,Controlled-Balance,37.0,Controlled-Balance,Slightly Textured,Friendly,Poron,4.3 mm,X-Soft,Strong,FALSE,★★★★★
+Sword,xsoft,WL,Controlled-Balance,35.5,Controlled-Balance,Smooth,Friendly,Poron,4.4 mm,X-Soft,Strong,FALSE,★★★★☆
+ACE Control,mid,X-Raypad,Controlled-Balance,24.0,Controlled-Balance,Smooth Textured,Unfriendly,Rubber,4.0 mm,Soft-Mid,Weak,FALSE,★★★☆☆
+99G Carbon,soft,ATK,Controlled,18.0,Controlled,Smooth,Usable,Polyurethane Foam,4.3 mm,Softer,Moderate,FALSE,★★★☆☆
+Athena,mid,DGG,Controlled,17.0,Controlled,Smooth Textured,Usable,Rubber,4.1 mm,Firm,Abysmal,FALSE,★★★☆☆
+SI09,mid,Irok,Controlled,16.0,Controlled,Slightly Textured,Usable,Rubber,5.1 mm,Soft-Mid,Weak,FALSE,★★★☆☆
+Zeus,soft,Madlions,Controlled,14.0,Controlled,Slightly Textured,Usable,Rubber,4.7 mm,Soft,Weak,FALSE,★★★☆☆
+Shadow Hunt PLR,xsoft,Matrova,Controlled,13.0,Controlled,Smooth,Usable,(Polyurethane?) Rubber,4.0 mm,X-Soft,Strong,FALSE,★★★★☆
+Crucible V2,mid,Padsmith,Controlled,12.0,Controlled,Smooth Textured,Friendly,CR Foam,3.3 mm,Soft-Mid,Weak,FALSE,★★★★☆
+Control,mid,PK,Controlled,11.0,Controlled,Slightly Textured,Usable,Rubber,4.4 mm,Mid,Weak,FALSE,★★★★★
+Speed,soft,PK,Controlled,10.0,Controlled,Silky Smooth,Usable,Rubber,4.0 mm,Soft,Weak,FALSE,★★★★☆
+Heavy Bee P.Chen S,mid,X-Raypad,Controlled,9.0,Controlled,Slightly Textured,Usable,Rubber,4.0 mm,Soft-Mid,Abysmal,FALSE,★★★☆☆
+Jupiter Pro,soft,LGG,Muddy,3.0,Muddy,Smooth,Usable,Poron,4.3 mm,Soft,Moderate,FALSE,★★★★★
+Shibu,mid,TALONGAMES,Muddy,2.0,Muddy,Smooth Textured,Unfriendly,Rubber,3.8 mm,Mid,Weak,FALSE,★★★☆☆
+Yu,mid,Trashpad,Muddy,1.0,Muddy,Smooth,Unfriendly,Rubber,4.7 mm,Mid,Weak,FALSE,★★★★☆
